@@ -1,4 +1,3 @@
-
 # InkJourney
 
 > **The Ink Journey Begins: Eastern Aesthetics Meets Modern Mobile Exploration**
@@ -43,7 +42,7 @@ Every journey deserves a canvas that captures both the scenery and the physical 
 Before downloading, installing, and running the project locally, ensure you have the following tools installed:
 
 - **Node.js** (v18.0 or higher) & **npm**
-- **Git** (or download the repository ZIP directly from GitHub)
+- **Git** (optional — source code can also be downloaded directly as a ZIP archive from GitHub)
 - **Expo Go** app installed on your physical Android/iOS device (for live development testing), or an Android emulator
 - **EAS CLI** (optional, required only for building a standalone Android `.apk`): `npm install -g eas-cli`
 
@@ -53,50 +52,51 @@ Before downloading, installing, and running the project locally, ensure you have
 
 ### Option 1: Download & Run Locally (For Developers / Assessors)
 
-1. **Download (Clone) the source code from GitHub:**
-   ```bash
-   git clone https://github.com/xitianle1577445796-star/InkJourney.git
-   cd InkJourney
-   ```
-   *(Alternatively, click the green **`<> Code`** button at the top of this repository and select **`Download ZIP`**, then extract the folder.)*
+1. **Download the source code from GitHub (choose either method):**
+   - **Method A — Direct ZIP Download (Recommended, no Git required):**
+     1. Click the green **`<> Code`** button at the top of this repository and select **`Download ZIP`**.
+     2. Extract `InkJourney-main.zip` and open the project root folder containing **`package.json`** and **`App.js`**.
+   - **Method B — Git Clone (If Git is installed):**
+     ```bash
+     git clone [https://github.com/xitianle1577445796-star/InkJourney.git](https://github.com/xitianle1577445796-star/InkJourney.git)
+     cd InkJourney
+     ```
 
 2. **Install all project dependencies:**
+   Open a terminal inside the project root folder (where `package.json` is located) and run:
    ```bash
    npm install
-   ```
+   Start the Expo development server:
 
-3. **Start the Expo development server:**
-   ```bash
-   npx expo start
-   ```
-   - Open **Expo Go** on an Android or iOS device and scan the QR code displayed in the terminal to launch the application immediately.
+Bash
+npx expo start
+Ensure your computer and mobile device are connected to the same network, then open Expo Go (Android/iOS) and scan the QR code displayed in the terminal.
 
-### Option 2: Build & Download Standalone Android APK
+(Tip: If campus or restricted Wi-Fi blocks local LAN connections between devices, run npx expo start --tunnel instead, or press w in the terminal to preview in a web browser.)
 
-1. **Log in to Expo Application Services (EAS):**
-   ```bash
-   npx eas login
-   ```
+Option 2: Build & Download Standalone Android APK
+Log in to Expo Application Services (EAS):
 
-2. **Build the downloadable `.apk` package:**
-   ```bash
-   npx eas build --platform android --profile preview
-   ```
-   - Once the cloud build completes, download the generated `.apk` file from the EAS dashboard link and install it directly onto any Android device.
+Bash
+npx eas login
+Build the downloadable .apk package:
 
----
+Bash
+npx eas build --platform android --profile preview
+Once the cloud build completes, download the generated .apk file from the EAS dashboard link and install it directly onto any Android device.
 
-## Usage Guidelines
+Usage Guidelines
+Record a Journey (Inscribe Tab): Enter a title, tap Get GPS to lock real-time satellite coordinates, capture a photo via Camera or Gallery, write reflections, and tap Save Inscription to persist the entry offline.
 
-1. **Record a Journey (`Inscribe` Tab):** Enter a title, tap **Get GPS** to lock real-time satellite coordinates, capture a photo via **Camera** or **Gallery**, write reflections, and tap **Save Inscription** to persist the entry offline.
-2. **Manage & Verify Persistence (`Annals` Tab):** View saved travel cards, tap **Edit** to modify titles or notes inline, tap **Share** to invoke the native OS share sheet, or tap **Delete** to remove an entry. Force-close and reopen the app to verify offline persistence via `AsyncStorage`.
-3. **Import Companions (`Friends` Tab):** Add companions manually or tap **Import Contacts** to grant permissions, search your phone's address book, and add travel mates.
-4. **Share Stories (`Community` Tab):** Publish traveler updates and tap **Share** on any post to send content to external apps.
-5. **Customize Theme & Language (`⚙️` Floating Button):** Open the Settings modal to toggle **Day / Night Mode**, adjust **Image Brightness (`20%–100%`)**, or switch between **8 languages** without restarting the app.
+Manage & Verify Persistence (Annals Tab): View saved travel cards, tap Edit to modify titles or notes inline, tap Share to invoke the native OS share sheet, or tap Delete to remove an entry. Force-close and reopen the app to verify offline persistence via AsyncStorage.
 
----
+Import Companions (Friends Tab): Add companions manually or tap Import Contacts to grant permissions, search your phone's address book, and add travel mates.
 
-## Implementation & Hardware Compatibility Notes
+Share Stories (Community Tab): Publish traveler updates and tap Share on any post to send content to external apps.
 
-- **Graceful Hardware Degradation:** Physical barometer sensors are absent on certain test devices. The `Barometer` listener safely defaults to `'N/A'` when pressure data is unavailable, while ambient temperature uses a `'25°C (Ambient)'` UI indicator where direct ambient thermal sensors are unsupported, preventing runtime crashes.
-- **Permission & Error Handling:** All hardware and system APIs (`Location`, `Camera`, `Gallery`, `Contacts`) verify runtime permissions and service availability prior to execution, displaying localized `Alert` dialogs if denied or unavailable.
+Customize Theme & Language (⚙️ Floating Button): Open the Settings modal to toggle Day / Night Mode, adjust Image Brightness (20%–100%), or switch between 8 languages without restarting the app.
+
+Implementation & Hardware Compatibility Notes
+Graceful Hardware Degradation: Physical barometer sensors are absent on certain test devices. The Barometer listener safely defaults to 'N/A' when pressure data is unavailable, while ambient temperature uses a '25°C (Ambient)' UI indicator where direct ambient thermal sensors are unsupported, preventing runtime crashes.
+
+Permission & Error Handling: All hardware and system APIs (Location, Camera, Gallery, Contacts) verify runtime permissions and service availability prior to execution, displaying localized Alert dialogs if denied or unavailable.
