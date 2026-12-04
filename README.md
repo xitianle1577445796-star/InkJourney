@@ -58,7 +58,7 @@ Before downloading, installing, and running the project locally, ensure you have
      2. Extract `InkJourney-main.zip` and open the project root folder containing **`package.json`** and **`App.js`**.
    - **Method B — Git Clone (If Git is installed):**
      ```bash
-     git clone [https://github.com/xitianle1577445796-star/InkJourney.git](https://github.com/xitianle1577445796-star/InkJourney.git)
+    git clone https://github.com/xitianle1577445796-star/InkJourney.git
      cd InkJourney
      ```
 
