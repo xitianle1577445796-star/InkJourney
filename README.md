@@ -52,41 +52,50 @@ Before downloading, installing, and running the project locally, ensure you have
 
 ### Option 1: Download & Run Locally (For Developers / Assessors)
 
-1. **Download the source code from GitHub (choose either method):**
-   - **Method A — Direct ZIP Download (Recommended, no Git required):**
-     1. Click the green **`<> Code`** button at the top of this repository and select **`Download ZIP`**.
-     2. Extract `InkJourney-main.zip` and open the project root folder containing **`package.json`** and **`App.js`**.
-   - **Method B — Git Clone (If Git is installed):**
-     ```bash
-    git clone https://github.com/xitianle1577445796-star/InkJourney.git
-     cd InkJourney
-     ```
+**Step 1: Download the source code from GitHub (choose either method)**
 
-2. **Install all project dependencies:**
-   Open a terminal inside the project root folder (where `package.json` is located) and run:
-   ```bash
-   npm install
-   ```
+- **Method A — Direct ZIP Download (Recommended, no Git required):**
+  1. Click the green **`<> Code`** button at the top of this repository and select **`Download ZIP`**.
+  2. Extract `InkJourney-main.zip` and open the project root folder containing **`package.json`** and **`App.js`**.
+- **Method B — Git Clone (If Git is installed):**
 
-3. **Start the Expo development server:**
-   ```bash
-   npx expo start
-   ```
-   - Ensure your computer and mobile device are connected to the same network, then open **Expo Go** (Android/iOS) and scan the QR code displayed in the terminal.
-   - *(Tip: If campus or restricted Wi-Fi blocks local LAN connections between devices, run `npx expo start --tunnel` instead, or press `w` in the terminal to preview in a web browser.)*
+```bash
+git clone [https://github.com/xitianle1577445796-star/InkJourney.git](https://github.com/xitianle1577445796-star/InkJourney.git)
+cd InkJourney
+```
+
+**Step 2: Install all project dependencies**
+
+Open a terminal inside the project root folder (where `package.json` is located) and run:
+
+```bash
+npm install
+```
+
+**Step 3: Start the Expo development server**
+
+```bash
+npx expo start
+```
+
+- Ensure your computer and mobile device are connected to the same network, then open **Expo Go** (Android/iOS) and scan the QR code displayed in the terminal.
+- *(Tip: If campus or restricted Wi-Fi blocks local LAN connections between devices, run `npx expo start --tunnel` instead, or press `w` in the terminal to preview in a web browser.)*
 
 ### Option 2: Build & Download Standalone Android APK
 
-1. **Log in to Expo Application Services (EAS):**
-   ```bash
-   npx eas login
-   ```
+**Step 1: Log in to Expo Application Services (EAS)**
 
-2. **Build the downloadable `.apk` package:**
-   ```bash
-   npx eas build --platform android --profile preview
-   ```
-   - Once the cloud build completes, download the generated `.apk` file from the EAS dashboard link and install it directly onto any Android device.
+```bash
+npx eas login
+```
+
+**Step 2: Build the downloadable `.apk` package**
+
+```bash
+npx eas build --platform android --profile preview
+```
+
+- Once the cloud build completes, download the generated `.apk` file from the EAS dashboard link and install it directly onto any Android device.
 
 ---
 
