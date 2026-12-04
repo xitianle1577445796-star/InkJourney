@@ -2,7 +2,7 @@
 
 > **The Ink Journey Begins: Eastern Aesthetics Meets Modern Mobile Exploration**
 
-**InkJourney** is a cross-platform mobile travel journaling and hardware-integrated application built with **React Native** and **Expo** for **COMP10013 Dynamic Web Technologies (Coursework 01)** at the University of the West of Scotland (UWS). Designed around traditional Eastern ink-wash painting aesthetics, it transforms every journey into a living digital scroll—uniting atmospheric storytelling, real-time device sensor telemetry, offline CRUD persistence, and native social connectivity.
+**InkJourney** is a cross-platform mobile travel journaling and hardware-integrated application built with **React Native** and **Expo (SDK 58)** for **COMP10013 Dynamic Web Technologies (Coursework 01)** at the University of the West of Scotland (UWS). Designed around traditional Eastern ink-wash painting aesthetics, it transforms every journey into a living digital scroll—uniting atmospheric storytelling, real-time device sensor telemetry, offline CRUD persistence, and native social connectivity.
 
 ---
 
@@ -22,7 +22,7 @@ Every journey deserves a canvas that captures both the scenery and the physical 
 
 ## Technical Stack
 
-- **Core Framework:** React Native, Expo SDK
+- **Core Framework:** React Native, Expo SDK 58
 - **State Management & Local Persistence (`App.js`):**
   - React Hooks (`useState`, `useEffect`) for reactive tab navigation, modal overlays, sensor lifecycle subscriptions, and dynamic theme styling
   - `@react-native-async-storage/async-storage` — Offline-first JSON key-value storage (`'trips'` and `'friends'`) ensuring full data persistence across app restarts
